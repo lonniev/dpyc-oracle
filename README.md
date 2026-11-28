@@ -92,38 +92,6 @@ This service is hosted on Horizon. Add it to your MCP client configuration:
 }
 ```
 
-## Related Repos
-
-The authoritative, always-current roster lives in the registry — call `list_services()` / `lookup_member()` / `network_versions()` for live data. The stable source repos:
-
-**Core**
-- [dpyc-community](https://github.com/lonniev/dpyc-community) — Registry, governance, and membership data
-- [tollbooth-dpyc](https://github.com/lonniev/tollbooth-dpyc) — Python SDK every Operator and Authority builds on
-- [tollbooth-sample](https://github.com/lonniev/tollbooth-sample) — Reference Operator template for new services
-- [tollbooth-pricing-studio](https://github.com/lonniev/tollbooth-pricing-studio) — iOS app Operators use to design pricing models
-- [tollbooth-web](https://github.com/lonniev/tollbooth-web) — Shared browser SDK for Operator front ends
-
-**Authorities** (certification chain)
-- [tollbooth-authority](https://github.com/lonniev/tollbooth-authority) — Certification + fee ledger
-- [tollbooth-authority-northamerica](https://github.com/lonniev/tollbooth-authority-northamerica) — Regional certifier
-- [tollbooth-authority-newengland](https://github.com/lonniev/tollbooth-authority-newengland) — Sub-regional certifier
-
-**Operators**
-- [thebrain-mcp](https://github.com/lonniev/thebrain-mcp) — Personal Brain knowledge graph
-- [excalibur-mcp](https://github.com/lonniev/excalibur-mcp) — X/Twitter posting
-- [schwab-mcp](https://github.com/lonniev/schwab-mcp) — Charles Schwab brokerage data
-- [taxsort-mcp](https://github.com/lonniev/taxsort-mcp) — Tax sorting + classification
-- [optionality-mcp](https://github.com/lonniev/optionality-mcp) — Options analytics
-- [cypher-mcp](https://github.com/lonniev/cypher-mcp) — Monetized graph answers (named Cypher over Neo4j/AuraDB)
-- [goodearth-mcp](https://github.com/lonniev/goodearth-mcp) — Region-scoped farm climate analytics
-- [beesknees-mcp](https://github.com/lonniev/beesknees-mcp) — The Bee's Knees, a multiplayer race to the queen
-- [roastify-mcp](https://github.com/lonniev/roastify-mcp) — Roastify coffee catalog and packaging artwork
-- [ChartRemotely-mcp](https://github.com/lonniev/ChartRemotely-mcp) — Puts a security on a desktop chart through a paired agent
-
-**Advocates** (shared utilities, unmonetized)
-- [tollbooth-oauth2-collector](https://github.com/lonniev/tollbooth-oauth2-collector) — OAuth2 authorization-code collection
-- [tollbooth-shortlinks](https://github.com/lonniev/tollbooth-shortlinks) — Ephemeral short URLs for OAuth flows
-
 <!-- dpyc-family -->
 ## Part of Tollbooth DPYC™
 
