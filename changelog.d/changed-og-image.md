@@ -1,0 +1,2 @@
+- A 1200×630 social-preview image, `assets/og-image.png`: a scholar's study with a brass orrery, an open reference book and a small telescope beside a coffee cup, under the headline "Ask first." Upload it by hand in repo Settings → Social preview.
+- The README credits The Phantom Tollbooth by Norton Juster and Jules Feiffer, in the same words as the Authority READMEs.
