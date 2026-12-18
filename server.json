@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.lonniev/dpyc-oracle",
+  "name": "com.tollbooth-dpyc/dpyc-oracle",
   "title": "DPYC Oracle",
   "description": "DPYC Oracle — free concierge for Tollbooth DPYC™ membership, governance and onboarding",
   "websiteUrl": "https://cafe.tollbooth-dpyc.com/products/dpyc-oracle",

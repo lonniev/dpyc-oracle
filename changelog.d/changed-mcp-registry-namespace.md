@@ -1,0 +1,1 @@
+- The Official MCP Registry name moves from `io.github.lonniev/dpyc-oracle` to `com.tollbooth-dpyc/dpyc-oracle`.
