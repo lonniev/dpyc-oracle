@@ -443,6 +443,11 @@ async def test_service_status():
     assert "python" in versions
     assert "fastmcp" in versions
     assert "nostr_sdk" in versions
+    assert result["telemetry_version"] == 1
+    telemetry = result["telemetry"]
+    assert telemetry["enabled"] is True
+    assert "process" in telemetry
+    assert "http" in telemetry
 
 
 @pytest.mark.asyncio

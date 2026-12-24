@@ -15,6 +15,8 @@ import httpx
 from fastmcp import Client, FastMCP
 from nostr_sdk import Event, PublicKey
 from tollbooth.holder_auth import SignedRequestProvider, signed_npub
+from tollbooth.telemetry import TELEMETRY_VERSION, snapshot
+from tollbooth.telemetry import enabled as telemetry_enabled
 
 from dpyc_oracle import __version__, relay_health, wallets
 from dpyc_oracle.config import OracleSettings
@@ -469,6 +471,11 @@ async def _commit_advocate(
 # signer (``_signed_by_authority``).
 mcp = FastMCP("dpyc-oracle", instructions=INSTRUCTIONS, auth=SignedRequestProvider())
 
+# Start request-driven telemetry when the extra is installed, so httpx
+# instrumentation is live before the first registry fetch. Collection still
+# happens on service_status; this only arms the in-process reader.
+telemetry_enabled()
+
 
 @mcp.tool()
 async def about() -> str:
@@ -774,6 +781,8 @@ async def service_status() -> dict:
         "versions": versions,
         "ecosystem_links": PROJECT_LINKS,
         "member_services": "Call list_services() for every live member service.",
+        "telemetry_version": TELEMETRY_VERSION,
+        "telemetry": snapshot(),
     }
 
 
